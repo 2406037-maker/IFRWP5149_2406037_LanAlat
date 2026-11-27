@@ -10,6 +10,12 @@
 
 ### Pertemuan 4 Use Case Diagram Lanjutan
 
+### Pertemuan 5
+
+### Pertemuan 6
+
+### Pertemuan 7 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
