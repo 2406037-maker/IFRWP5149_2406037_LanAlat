@@ -17,6 +17,8 @@
 ### Pertemuan 7 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
 
 
+### PERTEMUAN 8 CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/2406037-maker" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="2406037-maker" height="30" width="40" /></a>
