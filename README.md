@@ -21,6 +21,8 @@
 
 ### PERTEMUAN 9 COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK 
 
+### PERTEMUAN 10 DEPLOYMENT DIAGRAM: DARI KOMPONEN KE LINGKUNGAN IMPLEMENTASI
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/2406037-maker" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="2406037-maker" height="30" width="40" /></a>
